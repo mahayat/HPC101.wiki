@@ -1,2 +1,14 @@
 ### Basics
 * Load Module: `module load <name>`
+* Unload Module: `module unload <name>`
+* List Loaded Modules: `module list`
+* List Available Modules: `module avail`
+
+### Slurm
+* List Compute Nodes: `sinfo`
+* Job Queue: `squeue`
+* Job Stat: `sstat -j <job_id>`
+* Cancel Job: `scancel <job_id>`
+* Read Manual: `man srun`
+* Interactive Job: `srun -p gpu06 -t 6:00:00 -N 1 --cpus-per-task 32 --pty bash`
+* Batch Job: `sbatch`
