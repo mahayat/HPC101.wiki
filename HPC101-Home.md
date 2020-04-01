@@ -1,6 +1,7 @@
 ### Basics
 * Load Module: `module load <name>`
 * Unload Module: `module unload <name>`
+* Unload All Modules: `module purge`
 * List Loaded Modules: `module list`
 * List Available Modules: `module avail`
 
@@ -12,3 +13,4 @@
 * Read Manual: `man srun`
 * Interactive Job: `srun -p gpu06 -t 6:00:00 -N 1 --cpus-per-task 32 --pty bash`
 * Batch Job: `sbatch`
+* Node Details: `scontrol show node <node_name>`
