@@ -14,3 +14,7 @@
 * Interactive Job: `srun -p gpu06 -t 6:00:00 -N 1 --cpus-per-task 32 --pty bash`
 * Batch Job: `sbatch`
 * Node Details: `scontrol show node <node_name>`
+
+### Singularity
+* Load SIMG: `singularity shell --nv <name.simg>`
+* SIMG Locations: `/share/apps/singularity/images/`
