@@ -1,3 +1,6 @@
+### AHPCC
+* [How to use the Pinnacle Cluster](http://hpcwiki.uark.edu/doku.php/pinnacle_usage)
+
 ### Basics
 * Load Module: `module load <name>`
 * Unload Module: `module unload <name>`
@@ -8,6 +11,7 @@
 ### Slurm
 * List Compute Nodes: `sinfo`
 * Job Queue: `squeue`
+* User Job Queue: `squeue -u <user_name>`
 * Job Stat: `sstat -j <job_id>`
 * Cancel Job: `scancel <job_id>`
 * Read Manual: `man srun`
