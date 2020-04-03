@@ -1,5 +1,12 @@
+### FUC
+* `srun -p gpu06 -t 6:00:00 -N 1 --cpus-per-task 32 --pty bash`
+* `module load singularity`
+* `singularity shell --nv /share/apps/singularity/images/nvidia-pytorch-19.09-py3-ahpcc.simg`
+
 ### AHPCC
+* [HPC Wiki](http://hpcwiki.uark.edu/)
 * [How to use the Pinnacle Cluster](http://hpcwiki.uark.edu/doku.php/pinnacle_usage)
+* [AHPCC Slurm Job Watcher](http://hpcwiki.uark.edu/doku.php/ahpcc_slurmjob_watcher)
 
 ### Basics
 * Load Module: `module load <name>`
