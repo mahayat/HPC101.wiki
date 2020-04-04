@@ -7,6 +7,11 @@
 * [HPC Wiki](http://hpcwiki.uark.edu/)
 * [How to use the Pinnacle Cluster](http://hpcwiki.uark.edu/doku.php/pinnacle_usage)
 * [AHPCC Slurm Job Watcher](http://hpcwiki.uark.edu/doku.php/ahpcc_slurmjob_watcher)
+* [UVa](https://www.rc.virginia.edu/userinfo/rivanna/software/containers/)
+* [USC](https://hpcc.usc.edu/support/documentation/slurm/)
+* [slurmCheatsheet](https://westgrid.github.io/trainingMaterials/materials/schedulingKamil/slurmCheatsheet.pdf)
+* [No_Idea](https://doc.zih.tu-dresden.de/hpc-wiki/bin/view/Compendium/BindingAndDistributionOfTasks)
+* [UC Berkeley](https://research-it.berkeley.edu/services/high-performance-computing/running-your-jobs)
 
 ### Basics
 * Load Module: `module load <name>`
