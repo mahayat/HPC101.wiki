@@ -34,8 +34,3 @@
 ### Singularity
 * Load SIMG: `singularity shell --nv <name.simg>`
 * SIMG Locations: `/share/apps/singularity/images/`
-
-### Commonly Used
-* `srun -p gpu06 -t 6:00:00 -N 1 --cpus-per-task 32 --pty bash`
-* `module load singularity`
-* `singularity shell --nv /share/apps/singularity/images/nvidia-pytorch-19.09-py3-ahpcc.simg`
